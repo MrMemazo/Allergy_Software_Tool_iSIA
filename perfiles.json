@@ -1,0 +1,14 @@
+{
+    "1-1-20": {
+        "nombre": "Panel 1 completo de 20 determinaciones",
+        "codigos": ["t8", "e1", "w22", "f13", "f23", "f245", "f203/f17", "f25", "t11", "f14", "f4", "w1", "f3", "mm1", "e5", "i6", "f24", "f2", "d1/d2", "w6"]
+    },
+    "2-1-20": {
+        "nombre": "Panel 2 completo de 20 determinaciones",
+        "codigos": ["gm1", "e1", "w5", "f13", "mm3", "f245", "o1", "o201", "t14/t12", "f14", "i1", "w1", "w8", "m6", "e5", "t23", "i71", "f2", "d1", "w6"]
+    },
+    "3-1-20": {
+        "nombre": "Panel 3 completo de 20 determinaciones",
+        "codigos": ["mm3","e1","w22","f13","f23","f1","w1","fm3","tm3","f14","f88","f24","h1","f27","e5","i6","ccd","f2","d1/d2","w6"]
+    }
+}
